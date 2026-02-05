@@ -130,15 +130,6 @@ These exclusions are **intentional design decisions**, not missing features.
 CLEARCUT is not meant to grow into a platform —  
 it is meant to stay small, readable, and opinionated. It is clear DEMO.
 
-
----
-
-## Running the Demo Locally
-
-```bash
-npm install
-npm run dev
-
 ---
 
 ## Building for Deployment
@@ -206,3 +197,9 @@ SOFTWARE.
 **For deeper context and design decisions, see the documentation in `/docs`.**
 
 ---
+
+## Running the Demo Locally
+
+```bash
+npm install
+npm run dev
