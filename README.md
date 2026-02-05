@@ -8,6 +8,8 @@ This repository contains a **demonstration**, not a production product.
 
 **For deeper context and design decisions, see the documentation in `/docs`.**
 
+**Live Demo:** https://clearcut-demo.netlify.app/
+
 ---
 
 ## Why This Exists
